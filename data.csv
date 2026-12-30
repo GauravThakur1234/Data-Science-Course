@@ -1,0 +1,121 @@
+order_id,order_date,customer_name,city,category,product,quantity,unit_price_inr,discount_pct,payment_method,order_status,customer_rating
+ORD1002,2026-04-25,Priya Verma,Kolkata,Electronics,Wireless Mouse,3,599,5,Cash on Delivery,Delivered,3
+ORD1003,2026-04-30,Kabir Yadav,Panipat,Electronics,Wireless Mouse,1,599,5,Cash on Delivery,Delivered,1
+ORD1004,2026-01-04,Aanya Mehta,Chennai,Clothing,Sneakers,5,2999,10,Credit Card,Processing,3
+ORD1005,2026-07-14,Tara Patel,Delhi,Clothing,Hoodie,1,1799,0,Cash on Delivery,Delivered,5
+ORD1006,2026-10-10,Diya Rao,Hyderabad,Groceries,Coffee,4,399,0,UPI,Delivered,5
+ORD1007,2026-04-30,Karan Kapoor,Pune,Electronics,Keyboard,3,1299,0,Credit Card,Cancelled,4
+ORD1008,2026-02-06,Meera Gupta,,Books,Atomic Habits,2,399,10,Cash on Delivery,Shipped,3
+ORD1009,2026-01-29,Reyansh Kumar,Chennai,Books,The Alchemist,2,299,10,UPI,Delivered,2
+ORD1010,2026-09-13,Karan Gupta,Chennai,Clothing,Jacket,3,3499,5,Credit Card,Delivered,
+ORD1011,2026-10-27,Diya Singh,Bengaluru,Clothing,Jacket,5,3499,10,Net Banking,Delivered,5
+ORD1012,2026-03-20,Aanya Rao,Mumbai,Home,Desk Lamp,1,899,0,Cash on Delivery,Shipped,5
+ORD1013,2026-05-09,Aarav Kapoor,Mumbai,Home,Storage Box,4,499,20,Net Banking,Returned,5
+ORD1014,2026-08-11,Arjun Joshi,Bengaluru,Books,Atomic Habits,1,399,10,Net Banking,Delivered,1
+ORD1015,2026-04-12,Priya Joshi,Delhi,Electronics,Headphones,5,2499,,Net Banking,Delivered,5
+ORD1016,2026-07-05,Saanvi Singh,Delhi,Books,Calculus Workbook,1,550,0,Credit Card,Cancelled,5
+ORD1017,2026-02-05,Ananya Gupta,Chandigarh,Groceries,Coffee,1,399,15,Net Banking,Returned,5
+ORD1018,2026-08-05,Kabir Yadav,Chennai,Clothing,Hoodie,5,1799,20,Cash on Delivery,Returned,
+ORD1019,2026-03-03,Aarav Rao,Panipat,Books,Calculus Workbook,5,550,15,Credit Card,Delivered,2
+ORD1020,2026-11-20,Vihaan Mehta,Mumbai,Groceries,Almonds 500g,1,599,0,Net Banking,Delivered,2
+ORD1021,2026-10-04,Ishan Rao,Chandigarh,Clothing,Hoodie,4,1799,5,Credit Card,Delivered,
+ORD1022,2026-02-19,Aanya Malhotra,Delhi,Home,Coffee Mug,2,249,0,UPI,Shipped,4
+ORD1023,2026-05-08,,Bengaluru,Electronics,USB-C Hub,3,1899,0,Debit Card,Delivered,5
+ORD1024,2026-10-09,Priya Sharma,Mumbai,Home,Water Bottle,1,349,15,Credit Card,Delivered,5
+ORD1025,2026-04-20,Riya Kumar,Delhi,Clothing,Sneakers,4,2999,15,Cash on Delivery,Cancelled,
+ORD1026,2026-10-12,Kabir Patel,Hyderabad,Books,Calculus Workbook,3,550,15,UPI,Shipped,5
+ORD1027,2026-01-30,Rahul Gupta,Delhi,Groceries,Oats,1,199,10,Net Banking,Delivered,4
+ORD1028,2026-02-04,Ishita Rao,Hyderabad,Electronics,Keyboard,1,1299,20,Net Banking,Shipped,4
+ORD1029,2026-08-03,Reyansh Patel,Hyderabad,Groceries,Coffee,5,399,0,Debit Card,Shipped,5
+ORD1030,2026-11-27,Aditya Sharma,,Clothing,Hoodie,4,1799,5,Net Banking,Delivered,4
+ORD1031,2026-04-20,Diya Verma,Hyderabad,Groceries,Coffee,1,399,20,Debit Card,Delivered,3
+ORD1032,2026-06-04,Rahul Sharma,Panipat,Books,Data Science Guide,4,699,20,Debit Card,Shipped,
+ORD1033,2026-02-24,Saanvi Rao,Hyderabad,Electronics,Keyboard,3,1299,0,Debit Card,Processing,3
+ORD1034,2026-05-09,Aditya Kapoor,Jaipur,Clothing,Hoodie,5,1799,15,Debit Card,Cancelled,5
+ORD1035,2026-11-23,Karan Joshi,Jaipur,Electronics,Wireless Mouse,3,599,5,Net Banking,Returned,3
+ORD1036,2026-10-07,Priya Gupta,Jaipur,Electronics,Wireless Mouse,1,599,5,Credit Card,Delivered,4
+ORD1037,2026-07-03,Ishita Mehta,Panipat,Electronics,Headphones,3,2499,0,Cash on Delivery,Delivered,4
+ORD1038,2026-04-01,Reyansh Kumar,Hyderabad,Groceries,Almonds 500g,2,599,5,Debit Card,Cancelled,1
+ORD1039,2026-08-29,Karan Mehta,Chennai,Clothing,T-Shirt,4,499,0,Credit Card,Delivered,5
+ORD1040,2026-06-18,Arjun Mehta,Panipat,Clothing,T-Shirt,2,499,15,Cash on Delivery,Delivered,2
+ORD1041,2026-05-14,Arjun Sharma,Mumbai,Groceries,Green Tea,1,299,0,Net Banking,Delivered,
+ORD1042,2026-11-07,Ishan Singh,Chennai,Home,Bedsheet Set,3,1299,15,UPI,Returned,3
+ORD1043,2026-04-11,Reyansh Rao,Pune,Home,Desk Lamp,5,899,20,UPI,Delivered,2
+ORD1044,2026-06-17,Ananya Singh,Jaipur,Books,The Alchemist,3,299,15,Cash on Delivery,Delivered,4
+ORD1045,2026-07-27,Saanvi Singh,Jaipur,Clothing,Jacket,5,3499,10,Net Banking,Delivered,1
+ORD1046,2026-08-15,Riya Kapoor,Mumbai,Groceries,Green Tea,4,299,15,Debit Card,Shipped,5
+ORD1047,2026-05-01,Kabir Gupta,Delhi,Groceries,Oats,3,199,0,UPI,Shipped,4
+ORD1048,2026-08-22,Kabir Yadav,Jaipur,Clothing,Sneakers,5,2999,0,Cash on Delivery,Delivered,5
+ORD1049,2026-02-24,Rahul Malhotra,Delhi,Home,Water Bottle,2,349,0,Net Banking,Processing,4
+ORD1050,2026-08-26,Tara Mehta,Chandigarh,Clothing,T-Shirt,4,499,5,Net Banking,Shipped,
+ORD1051,2026-03-23,Arjun Singh,Chennai,Groceries,Olive Oil,5,749,15,Net Banking,Processing,4
+ORD1052,2026-02-09,Reyansh Mehta,Panipat,Home,Water Bottle,3,349,,UPI,Shipped,4
+ORD1053,2026-03-20,Aanya Mehta,Panipat,Clothing,Jeans,2,1499,15,Cash on Delivery,Shipped,2
+ORD1054,2026-07-19,Aarav Rao,Jaipur,Home,Desk Lamp,2,899,15,Cash on Delivery,Cancelled,5
+ORD1055,2026-08-03,Tara Singh,Chandigarh,Electronics,Headphones,3,2499,15,Credit Card,Delivered,5
+ORD1056,2026-07-19,Vivaan Yadav,Bengaluru,Books,Calculus Workbook,4,550,0,Cash on Delivery,Delivered,5
+ORD1057,2026-07-21,Aditya Kapoor,Jaipur,Clothing,Jacket,5,3499,0,Credit Card,Shipped,5
+ORD1058,2026-07-14,Reyansh Kumar,Chennai,Home,Water Bottle,1,349,10,Cash on Delivery,Delivered,4
+ORD1059,2026-10-04,Meera Kapoor,Mumbai,Books,Python Basics,4,450,0,UPI,Delivered,
+ORD1060,2026-11-15,Ishita Rao,Hyderabad,Electronics,Keyboard,2,1299,0,Cash on Delivery,Delivered,3
+ORD1061,2026-11-07,Riya Patel,Mumbai,Books,Atomic Habits,2,399,20,Net Banking,Returned,5
+ORD1062,2026-07-23,Ishan Yadav,Hyderabad,Electronics,Headphones,5,2499,15,UPI,Returned,3
+ORD1063,2026-01-22,Diya Verma,Panipat,Books,The Alchemist,1,299,20,Debit Card,Delivered,4
+ORD1064,2026-08-10,Karan Yadav,Bengaluru,Electronics,USB-C Hub,4,1899,0,Cash on Delivery,Returned,5
+ORD1065,2026-10-03,Ishan Patel,Pune,Clothing,Jacket,3,3499,20,Credit Card,Processing,4
+ORD1066,2026-08-26,Reyansh Sharma,Chandigarh,Electronics,Headphones,4,2499,5,Debit Card,Delivered,5
+ORD1067,2026-05-13,Arjun Joshi,,Clothing,Sneakers,2,2999,10,Net Banking,Delivered,5
+ORD1068,2026-09-08,Neha Kapoor,Chandigarh,Clothing,T-Shirt,2,499,15,Cash on Delivery,Delivered,4
+ORD1069,2026-07-27,Ishan Mehta,Chandigarh,Electronics,Wireless Mouse,3,599,5,Net Banking,Shipped,4
+ORD1070,2026-06-19,Saanvi Patel,Hyderabad,Groceries,Green Tea,4,299,20,UPI,Delivered,4
+ORD1071,2026-04-05,Arjun Yadav,Kolkata,Clothing,Hoodie,1,1799,20,Net Banking,Delivered,5
+ORD1072,2026-06-01,Aarav Yadav,Panipat,Groceries,Green Tea,1,299,5,Credit Card,Delivered,3
+ORD1073,2026-05-30,Neha Verma,Delhi,Books,Python Basics,1,450,20,Net Banking,Shipped,3
+ORD1074,2026-06-24,Neha Verma,Mumbai,Books,Calculus Workbook,4,550,15,Cash on Delivery,Delivered,2
+ORD1075,2026-03-19,Saanvi Verma,Hyderabad,Home,Desk Lamp,5,899,0,UPI,Delivered,5
+ORD1076,2026-11-13,Karan Malhotra,Chennai,Groceries,Olive Oil,5,749,20,Net Banking,Delivered,5
+ORD1077,2026-01-31,Kabir Kapoor,Hyderabad,Home,Bedsheet Set,5,1299,20,Debit Card,Shipped,5
+ORD1078,2026-10-10,Karan Yadav,Kolkata,Electronics,Keyboard,2,1299,5,Cash on Delivery,Delivered,1
+ORD1079,2026-05-25,Meera Patel,Kolkata,Books,Python Basics,2,450,10,Credit Card,Shipped,4
+ORD1080,2026-03-18,Aditya Sharma,Bengaluru,Home,Desk Lamp,5,899,5,Debit Card,Cancelled,5
+ORD1081,2026-03-05,Vivaan Patel,Panipat,Groceries,Oats,3,199,15,Net Banking,Delivered,4
+ORD1082,2026-01-21,Tara Patel,Delhi,Home,Coffee Mug,1,249,20,UPI,Cancelled,5
+ORD1083,2026-05-18,Riya Malhotra,Panipat,Clothing,Jacket,5,3499,0,Cash on Delivery,Delivered,5
+ORD1084,2026-11-22,,Jaipur,Books,Data Science Guide,5,699,15,Debit Card,Processing,
+ORD1085,2026-07-30,Vivaan Joshi,Delhi,Books,Python Basics,2,450,10,Cash on Delivery,Shipped,4
+ORD1086,2026-03-01,Rahul Sharma,Panipat,Electronics,Headphones,3,2499,10,Cash on Delivery,Returned,4
+ORD1087,2026-07-05,Karan Sharma,Hyderabad,Home,Desk Lamp,2,899,20,Debit Card,Shipped,5
+ORD1088,2026-09-06,Tara Singh,Bengaluru,Groceries,Almonds 500g,3,599,15,Debit Card,Delivered,
+ORD1089,2026-02-17,Ishita Malhotra,Mumbai,Groceries,Coffee,5,399,15,Credit Card,Delivered,5
+ORD1090,2026-08-01,Meera Malhotra,Panipat,Home,Bedsheet Set,5,1299,10,Credit Card,Processing,
+ORD1091,2026-03-11,Aanya Mehta,Panipat,Home,Water Bottle,5,349,20,Debit Card,Cancelled,4
+ORD1092,2026-10-24,Ananya Malhotra,Panipat,Electronics,Headphones,3,2499,20,Cash on Delivery,Returned,5
+ORD1093,2026-07-13,Kabir Yadav,Hyderabad,Books,Atomic Habits,5,399,20,Net Banking,Delivered,4
+ORD1094,2026-06-12,Vivaan Kumar,Bengaluru,Home,Water Bottle,4,349,0,Cash on Delivery,Processing,5
+ORD1095,2026-06-19,Karan Verma,Panipat,Electronics,Keyboard,5,1299,20,Cash on Delivery,Cancelled,5
+ORD1096,2026-02-08,Reyansh Rao,Jaipur,Electronics,Keyboard,4,1299,5,UPI,Delivered,
+ORD1097,2026-11-17,Priya Sharma,Kolkata,Books,The Alchemist,4,299,10,UPI,Shipped,5
+ORD1098,2026-08-11,Ishita Malhotra,Bengaluru,Clothing,Hoodie,2,1799,0,Debit Card,Returned,5
+ORD1099,2026-05-31,Meera Joshi,Jaipur,Electronics,Wireless Mouse,3,599,0,Net Banking,Delivered,4
+ORD1100,2026-11-09,Meera Malhotra,Kolkata,Clothing,Jeans,2,1499,0,Credit Card,Cancelled,5
+ORD1101,2026-05-11,Karan Patel,Panipat,Clothing,Sneakers,3,2999,15,Credit Card,Shipped,5
+ORD1102,2026-06-03,Arjun Malhotra,Chennai,Electronics,USB-C Hub,3,1899,20,Credit Card,Shipped,4
+ORD1103,2026-07-15,Saanvi Sharma,Jaipur,Home,Coffee Mug,1,249,5,Debit Card,Delivered,5
+ORD1104,2026-09-12,Meera Rao,Pune,Electronics,Power Bank,1,1599,20,Credit Card,Processing,
+ORD1105,2026-11-18,Vihaan Patel,Chandigarh,Clothing,Jacket,3,3499,5,UPI,Delivered,5
+ORD1106,2026-06-01,Kabir Gupta,Panipat,Groceries,Green Tea,2,299,0,Debit Card,Delivered,4
+ORD1107,2026-05-12,Saanvi Yadav,Pune,Groceries,Oats,3,199,5,UPI,Cancelled,
+ORD1108,2026-07-23,Diya Verma,Jaipur,Home,Desk Lamp,2,899,5,UPI,Returned,5
+ORD1109,2026-07-08,Ishan Kumar,Pune,Books,The Alchemist,1,299,15,UPI,Shipped,5
+ORD1110,2026-10-15,Aditya Kapoor,Chandigarh,Clothing,Sneakers,1,2999,20,Debit Card,Delivered,5
+ORD1111,2026-01-20,Ishita Singh,Panipat,Home,Desk Lamp,2,899,0,Credit Card,Delivered,5
+ORD1112,2026-08-03,Aanya Kapoor,Mumbai,Home,Coffee Mug,3,249,20,Cash on Delivery,Shipped,5
+ORD1113,2026-07-09,Meera Mehta,Mumbai,Groceries,Olive Oil,3,749,0,Debit Card,Delivered,4
+ORD1114,2026-05-22,Karan Verma,Hyderabad,Groceries,Green Tea,1,299,15,Net Banking,Delivered,3
+ORD1115,2026-03-06,Priya Singh,Kolkata,Electronics,Wireless Mouse,3,599,5,Credit Card,Processing,4
+ORD1116,2026-01-02,Ananya Joshi,Chennai,Clothing,Hoodie,2,1799,20,Credit Card,Delivered,
+ORD1117,2026-07-03,Reyansh Sharma,Bengaluru,Electronics,Wireless Mouse,2,599,0,Debit Card,Processing,4
+ORD1118,2026-02-28,Diya Joshi,Kolkata,Electronics,Keyboard,4,1299,20,UPI,Processing,4
+ORD1119,2026-01-23,Rahul Patel,Chandigarh,Home,Storage Box,2,499,20,UPI,Shipped,
+ORD1120,2026-02-25,Aditya Verma,Pune,Electronics,USB-C Hub,4,1899,15,Net Banking,Delivered,
+ORD1121,2026-11-16,Reyansh Kumar,Kolkata,Clothing,T-Shirt,2,499,10,Net Banking,Shipped,5
